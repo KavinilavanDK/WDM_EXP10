@@ -1,6 +1,9 @@
 ### EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
-### DATE: 
-### AIM: To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
+### NAME: KAVI NILAVAN DK
+### REG NO: 212223230103
+
+### AIM: 
+To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
 ### Description: 
 <div align = "justify">
 
@@ -27,4 +30,8 @@
 
 ### Output:
 
+![alt text](image.png)
+![alt text](image-1.png)
+
 ### Result:
+Thus, Sentimental Analysis for the given data using Rapidminer is done successfully.
